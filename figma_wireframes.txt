@@ -1,0 +1,5 @@
+Figma Wireframes:
+Home Dashboard
+Weather Cards
+AQI Indicator
+City Search
